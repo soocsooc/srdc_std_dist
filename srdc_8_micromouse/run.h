@@ -42,9 +42,9 @@ public:
   short max_speed;
   float turn_accel;
   float fast_accel;  // 最短走行で複数区画をまとめて走るstraight()の加速度[m/s^2]
-  short uturn_back_len;   // uTurn()のバック距離[mm]
+  short uturn_back_len;  // uTurn()のバック距離[mm]
   short wall_return_len;  // 壁に当てた後、区画中心へ戻る前進距離[mm](uTurn()・走行開始時)
-  short uturn_speed;      // uTurn()のバック/前進の速度[mm/s]
+  short uturn_speed;  // uTurn()のバック/前進の速度[mm/s]
   t_control con_wall;
 
   float tire_diameter;

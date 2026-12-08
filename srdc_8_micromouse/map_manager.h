@@ -74,7 +74,7 @@ public:
 
 private:
   unsigned short steps_map[MAZESIZE_MAX][MAZESIZE_MAX];  //歩数マップ
-  t_wall wall[MAZESIZE_MAX][MAZESIZE_MAX];               //壁の情報を格納する構造体配列
+  t_wall wall[MAZESIZE_MAX][MAZESIZE_MAX];  //壁の情報を格納する構造体配列
   // goalArriveSet()で記録したゴールの区画。positionInit()で無効に戻す
   bool goal_arrived;
   unsigned char goal_arrive_x, goal_arrive_y;

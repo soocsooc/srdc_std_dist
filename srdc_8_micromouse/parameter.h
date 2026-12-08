@@ -77,7 +77,7 @@
 // 加速度と速度。走行モード1〜3で走らせ、スリップ・脱調・壁への衝突が出たら下げる
 #define SEARCH_ACCEL 1.0  // 直進の加速度[m/s^2]
 #define TURN_ACCEL 1.0    // 超信地旋回の加速度[m/s^2]
-#define FAST_ACCEL 2.5    // 最短走行で複数区画をまとめて走る直進の加速度[m/s^2]
+#define FAST_ACCEL 2.5  // 最短走行で複数区画をまとめて走る直進の加速度[m/s^2]
 #define SEARCH_SPEED 400  // 探索の速度[mm/s]。曲がり角の前後は半区画で止まれる速度まで下げる
 #define MAX_SPEED 1000    // 最短走行の直進の最高速度[mm/s]
 #define MIN_SPEED 30      // 最低速度[mm/s]
